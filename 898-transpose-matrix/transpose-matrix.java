@@ -5,9 +5,7 @@ class Solution {
         int[][] ans = new int[n][m];
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < matrix[i].length; j++) {
-                if (j < n) {
                     ans[j][i] = matrix[i][j];
-                }
             }
         }
         return ans;
